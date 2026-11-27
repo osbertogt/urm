@@ -111,6 +111,7 @@ if (empty($_SESSION['usuario_id'])) {
 				  </span>
 				</h5>
 
+				  <?php @include_once __DIR__ . '/assets/adm_aviso.php'; if (function_exists('adm_aviso_html')) { echo adm_aviso_html('small p-2 mb-2'); } ?>
 				  <button class="btn btn-danger d-block w-100 text-center" onclick="cerrarSesion()">
 					<i class="bi bi-door-closed"></i> Cerrar sesión
 				  </button>

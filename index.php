@@ -111,6 +111,7 @@
                 <input class="form-check-input" type="checkbox" name="recordar" id="recordar">
                 <label class="form-check-label" for="recordar">Recordar usuario</label>
               </div>
+              <?php @include_once __DIR__ . '/assets/adm_aviso.php'; if (function_exists('adm_aviso_html')) { echo adm_aviso_html('py-2 mb-3'); } ?>
               <button type="submit" class="btn btn-primary w-100">Ingresar</button>
             </form>
           </div>
